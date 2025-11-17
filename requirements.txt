@@ -1,0 +1,8 @@
+tensorflow
+numpy
+pandas
+scikit-learn
+matplotlib
+cv2
+torchinfo
+torch torchvision
